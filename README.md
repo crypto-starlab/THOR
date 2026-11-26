@@ -1,3 +1,7 @@
+
+This repository contains the code accompanying the paper ["THOR: Secure Transformer Inference with Homomorphic Encryption"](https://doi.org/10.1145/3719027.3765150) 
+
+
 # 1.Download files from Google Drive
 The following directories are not included in the repository due to size:
 - `datasets/`
